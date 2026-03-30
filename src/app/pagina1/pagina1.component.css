@@ -1,0 +1,10 @@
+@media print {
+  .no-print, .btn, .invalid-feedback {
+    display: none !important;
+  }
+  
+  input {
+    border: none !important;
+    background: transparent !important;
+  }
+}
